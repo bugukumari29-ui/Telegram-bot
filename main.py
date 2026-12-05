@@ -1,4 +1,4 @@
- import asyncio
+import asyncio
 """Entry point. Polling mode locally, webhook mode when WEBHOOK_URL is set."""
 import logging
 
