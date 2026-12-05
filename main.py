@@ -1,4 +1,3 @@
-import asyncio
 """Entry point. Polling mode locally, webhook mode when WEBHOOK_URL is set."""
 import logging
 
@@ -62,4 +61,4 @@ def main():
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+      main
